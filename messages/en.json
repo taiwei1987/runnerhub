@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "title": "RunnerHub",
+    "subtitle": "Running Shoe Database",
+    "switchLang": "中文"
+  },
+  "search": {
+    "placeholder": "Search brand or model...",
+    "filters": "Filters",
+    "brand": "Brand",
+    "category": "Category",
+    "terrain": "Terrain",
+    "allBrands": "All Brands",
+    "allCategories": "All Categories",
+    "allTerrains": "All Terrains",
+    "reset": "Reset"
+  },
+  "categories": {
+    "daily-training": "Daily Training",
+    "racing": "Racing",
+    "tempo": "Tempo",
+    "trail": "Trail",
+    "stability": "Stability"
+  },
+  "terrains": {
+    "road": "Road",
+    "trail": "Trail",
+    "track": "Track"
+  },
+  "shoe": {
+    "weight": "Weight",
+    "drop": "Drop",
+    "cushioning": "Cushioning",
+    "arch": "Arch Type",
+    "targetRunner": "Best For",
+    "priceRange": "Price Range",
+    "releaseDate": "Release Date",
+    "terrain": "Terrain",
+    "category": "Category",
+    "back": "Back to list"
+  },
+  "archTypes": {
+    "neutral": "Neutral",
+    "high": "High Arch",
+    "flat": "Flat Feet",
+    "overpronation": "Overpronation"
+  },
+  "footer": {
+    "total": "{count} shoes in database",
+    "powered": "Data continuously updated"
+  }
+}

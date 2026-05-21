@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "title": "RunnerHub",
+    "subtitle": "跑鞋数据库",
+    "switchLang": "English"
+  },
+  "search": {
+    "placeholder": "搜索品牌或型号...",
+    "filters": "筛选",
+    "brand": "品牌",
+    "category": "用途",
+    "terrain": "路面",
+    "allBrands": "全部品牌",
+    "allCategories": "全部用途",
+    "allTerrains": "全部路面",
+    "reset": "重置"
+  },
+  "categories": {
+    "daily-training": "日常训练",
+    "racing": "竞速",
+    "tempo": "节奏训练",
+    "trail": "越野",
+    "stability": "稳定支撑"
+  },
+  "terrains": {
+    "road": "公路",
+    "trail": "越野",
+    "track": "田径场"
+  },
+  "shoe": {
+    "weight": "重量",
+    "drop": "落差",
+    "cushioning": "缓震科技",
+    "arch": "适合足弓",
+    "targetRunner": "适合人群",
+    "priceRange": "价格区间",
+    "releaseDate": "上市时间",
+    "terrain": "适合路面",
+    "category": "定位",
+    "back": "返回列表"
+  },
+  "archTypes": {
+    "neutral": "正常足弓",
+    "high": "高足弓",
+    "flat": "扁平足",
+    "overpronation": "过度内翻"
+  },
+  "footer": {
+    "total": "共收录 {count} 款跑鞋",
+    "powered": "数据持续更新中"
+  }
+}
